@@ -1,0 +1,43 @@
+<footer class="site-footer">
+    <div class="wrap footer__grid">
+      <div class="footer__blurb">
+        <a class="logo" href="{{ "/" | relURL }}" aria-label="Sublevel Audio, home">
+          <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M12 1.5a10.5 10.5 0 0 1 0 21 6 10.5 0 0 0 0-21z"/></svg>
+          <span>sublevel</span>
+        </a>
+        <p>A label and collective of club producers making royalty-free sample packs and DJ tools. Recorded in Rotterdam and Montréal, after dark.</p>
+      </div>
+      <div class="footer__col">
+        <p class="footer__head">Sounds</p>
+        <a href="{{ "/" | relURL }}#packs">New packs</a>
+        <a href="{{ "/" | relURL }}#packs">Genres</a>
+        <a href="{{ "pricing/" | relURL }}">Single packs</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__head">Booth</p>
+        <a href="{{ "/" | relURL }}#tools">Camelot wheel</a>
+        <a href="{{ "/" | relURL }}#tools">Key finder</a>
+        <a href="{{ "/" | relURL }}#tools">Stem splitter</a>
+      </div>
+      <div class="footer__col">
+        <p class="footer__head">Company</p>
+        <a href="{{ "about/" | relURL }}">About</a>
+        <a href="{{ "pricing/" | relURL }}">Pricing</a>
+        <a href="{{ "pricing/" | relURL }}#faq">Licence</a>
+        <a href="{{ "blog/" | relURL }}">Blog</a>
+        <a href="{{ "contact/" | relURL }}">Contact</a>
+      </div>
+    </div>
+    <div class="wrap footer__base">
+      <p>© {{ now.Year }} Sublevel Audio B.V. All sounds royalty-free.</p>
+      <p class="mono">Made after dark · 51.92° N</p>
+    </div>
+    <p class="theme-credit">Free theme by <a href="https://dreamr-design.github.io/dreamr-web" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>
+  </footer>
+{{- if $.Site.Params.chatsy_agent_id }}
+<script src="https://cdn.jsdelivr.net/npm/chatsy@latest/dist/chatsy.min.js" data-agent-id="{{ $.Site.Params.chatsy_agent_id }}" data-button-background-color="#ff5a3c" data-button-text-color="#000000"></script>
+{{- end }}
+{{- if $.Site.Params.slapform_form_id }}
+<script src="https://cdn.jsdelivr.net/npm/slapform@latest/dist/slapform.min.js" defer></script>
+{{- end }}
+

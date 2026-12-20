@@ -1,0 +1,22 @@
+<a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header__inner">
+      <a class="logo" href="{{ "/" | relURL }}" aria-label="Sublevel Audio, home">
+        <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M12 1.5a10.5 10.5 0 0 1 0 21 6 10.5 0 0 0 0-21z"/></svg>
+        <span>sublevel</span>
+      </a>
+      <button class="menu-btn" type="button" aria-controls="nav" aria-expanded="false"><span class="sr-only">Menu</span><span class="menu-btn__bars" aria-hidden="true"></span></button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <ul>
+          <li><a href="{{ "/" | relURL }}"{{- if eq .RelPermalink ("/" | relURL) }} aria-current="page"{{- end }}>Sounds</a></li>
+          <li><a href="{{ "/" | relURL }}#tools">DJ tools</a></li>
+          <li><a href="{{ "pricing/" | relURL }}"{{- if eq .RelPermalink ("pricing/" | relURL) }} aria-current="page"{{- end }}>Pricing</a></li>
+          <li><a href="{{ "about/" | relURL }}"{{- if eq .RelPermalink ("about/" | relURL) }} aria-current="page"{{- end }}>About</a></li>
+          <li><a href="{{ "blog/" | relURL }}"{{- if eq .RelPermalink ("blog/" | relURL) }} aria-current="page"{{- end }}>Blog</a></li>
+          <li><a href="{{ "contact/" | relURL }}"{{- if eq .RelPermalink ("contact/" | relURL) }} aria-current="page"{{- end }}>Contact</a></li>
+          <li class="nav__cta"><a href="{{ "pricing/" | relURL }}"{{- if eq .RelPermalink ("pricing/" | relURL) }} aria-current="page"{{- end }}>Start with 100 free credits</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--primary btn--small header__cta" href="{{ "pricing/" | relURL }}">Start free</a>
+    </div>
+  </header>
